@@ -1219,3 +1219,12 @@ body, .menu-section, .schedule-section, .about-section, .why-section, .faq-secti
 @media (max-width: 800px) {
   .hero { padding-bottom: 96px; background-size: 118% auto; }
 }
+
+/* Mobile: all content images near 1:1, slightly portrait. */
+@media (max-width: 800px) {
+  .dish-card img, .about-layout img {
+    width: 100%;
+    aspect-ratio: 1 / 1.08;
+    object-fit: cover;
+  }
+}
