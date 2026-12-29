@@ -1,423 +1,223 @@
 <!doctype html>
-<html lang="he" dir="rtl" class="js">
+<html lang="he" dir="rtl">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="איטלקיאנה - סדנת בישול איטלקית משפחתית בפרדס חנה־כרכור עם פיצה, פסטה, לזניה וטירמיסו." />
-    <title>איטלקיאנה | חוויה איטלקית קולינרית בפרדס חנה</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="סדנת בישול איטלקית משפחתית באיטלקיאנה, פרדס חנה־כרכור.">
+    <title>איטלקיאנה | סדנת בישול איטלקית</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=12">
   </head>
   <body>
-    <a class="skip-link" href="#main">דילוג לתוכן המרכזי</a>
-
-    <header class="site-header" data-header>
+    <a class="skip-link" href="#main">דילוג לתוכן</a>
+    <header class="site-header">
       <div class="header-inner">
-        <a class="brand" href="#hero" aria-label="איטלקיאנה - מעבר לראש העמוד">
-          <img src="photos/logo.webp" class="brand-logo" alt="איטלקיאנה לוגו" />
-          <span>איטלקיאנה</span>
-        </a>
-        <nav class="main-nav" aria-label="ניווט ראשי">
-          <a href="#why">למה אנחנו</a>
-          <a href="#menu">מה מכינים</a>
-          <a href="#schedule">לו״ז</a>
-          <a href="#registration">הרשמה</a>
+        <a class="wordmark" href="#top">איטלקיאנה</a>
+        <nav class="desktop-nav" aria-label="ניווט ראשי">
+          <a href="#menu">התפריט</a>
+          <a href="#why">הסדנה</a>
+          <a href="#schedule">לוח הזמנים</a>
+          <a href="#about">עלינו</a>
+          <a href="#faq">שאלות</a>
         </nav>
-        <a class="header-cta" href="#registration">להשאיר פרטים</a>
+        <details class="mobile-nav">
+          <summary>תפריט</summary>
+          <nav aria-label="ניווט בנייד">
+            <a href="#menu">התפריט</a>
+            <a href="#why">הסדנה</a>
+            <a href="#schedule">לוח הזמנים</a>
+            <a href="#about">עלינו</a>
+            <a href="#faq">שאלות</a>
+          </nav>
+        </details>
+        <a class="header-button" href="#registration">
+          <span class="button-full">להרשמה לסדנה</span>
+          <span class="button-short">הרשמה</span>
+        </a>
       </div>
     </header>
 
     <main id="main">
-
-      <!-- HERO -->
-      <section class="hero" id="hero" aria-labelledby="hero-title">
-        <video class="hero-video" autoplay muted loop playsinline preload="metadata">
-          <source src="https://www.pexels.com/download/video/19120193/" type="video/mp4" />
-        </video>
-        <div class="hero-overlay" aria-hidden="true"></div>
-        <div class="hero-content reveal">
-          <p class="hero-kicker">פרדס חנה־כרכור · סדנת בישול איטלקית</p>
-          <h1 id="hero-title">איטלקיאנה | חוויה איטלקית קולינרית</h1>
-          <p class="hero-subtitle">סדנת בישול מעשית לכל המשפחה. לומדים, לשים, מבלים ואוכלים ביחד.</p>
-          <a class="btn btn-primary" href="#registration">דברו איתנו</a>
-          
-        </div>
-      </section>
-
-      <!-- WHY SECTION -->
-      <section class="section section-intro" id="why" aria-labelledby="why-title">
-        <div class="container">
-          <div class="section-heading reveal">
-            
-            <p class="section-kicker">חוויה שמתחילה בידיים</p>
-            <h2 id="why-title">למה איטלקיאנה?</h2>
-          </div>
-
-          <div class="feature-grid" data-stagger="70">
-            <!-- Card 01 -->
-            <article class="feature-card card-red reveal">
-              <div class="feature-number">01</div>
-              <div class="feature-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="color:#c0392b">
-                  <path d="M7 7h10M7 12h10M7 17h5"/>
-                  <path d="M3 5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
-                  <circle cx="17" cy="17" r="3" fill="none"/>
-                  <path d="m19.5 19.5 1.5 1.5"/>
-                </svg>
-              </div>
-              <h3>חוויה מעשית</h3>
-              <p>לא באים להסתכל – באים ללכלך את הידיים בקמח. כולם משתתפים, מהקטנים ועד הגדולים.</p>
-            </article>
-
-            <!-- Card 02 -->
-            <article class="feature-card card-neutral reveal">
-              <div class="feature-number">02</div>
-              <div class="feature-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="color:#b8936a">
-                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/>
-                  <path d="M12 8v4l3 3"/>
-                  <path d="M9 2.458A10 10 0 0 1 12 2"/>
-                  <path d="M2.458 9A10 10 0 0 1 2 12"/>
-                </svg>
-              </div>
-              <h3>הסודות של איטליה</h3>
-              <p>מפיצה נאפוליטנית מושלמת ועד פסטה טרייה בעבודת יד ולזניה עשירה.</p>
-            </article>
-
-            <!-- Card 03 -->
-            <article class="feature-card card-green reveal">
-              <div class="feature-number">03</div>
-              <div class="feature-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="color:#2d8a4e">
-                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
-                  <circle cx="9" cy="7" r="4"/>
-                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
-                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-                </svg>
-              </div>
-              <h3>זמן איכות אמיתי</h3>
-              <p>ניתוק מהמסכים, חיבור סביב השולחן. מתאים כחוויה משפחתית מגבשת או לדייט זוגי ייחודי.</p>
-            </article>
-          </div>
-
-          <!-- Stats — free floating -->
-          <div class="why-proof-bar reveal" role="list" aria-label="נתוני הצלחה">
-            <p role="listitem">
-              <span class="stat-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
-                  <circle cx="9" cy="7" r="4"/>
-                  <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
-                </svg>
-              </span>
-              <span class="why-stat-value">200+</span>
-              משפחות שהשתתפו
-            </p>
-            <p role="listitem">
-              <span class="stat-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
-                </svg>
-              </span>
-              <span class="why-stat-value">4.9</span>
-              דירוג ממוצע
-            </p>
-            <p role="listitem">
-              <span class="stat-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="10"/>
-                  <polyline points="12 6 12 12 16 14"/>
-                </svg>
-              </span>
-              <span class="why-stat-value">3</span>
-              שעות של בישול ואכילה
-            </p>
-          </div>
-
-          <div class="why-cta-wrap reveal">
-            <a class="btn btn-primary why-cta" href="#registration">דברו איתנו</a>
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-inner">
+          <h1 id="hero-title">
+            <span>סדנת בישול איטלקית</span>
+            <span>לכל המשפחה</span>
+          </h1>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#registration">להרשמה לסדנה</a>
+            <a class="button button-outline" href="#menu">מה מכינים בסדנה</a>
           </div>
         </div>
       </section>
 
-      <!-- MENU SECTION — EDITORIAL ZIGZAG -->
       <section class="section menu-section" id="menu" aria-labelledby="menu-title">
-        <div class="menu-section-bg" aria-hidden="true"></div>
-        <div class="container">
-          <div class="section-heading reveal">
-            <p class="section-kicker">התפריט של הערב</p>
-            <h2 id="menu-title">מה על השולחן?</h2>
+        <div class="section-inner">
+          <h2 id="menu-title">מה מכינים בסדנה?</h2>
+          <div class="dish-grid">
+            <article class="dish-card dish-pizza">
+              <img src="photos/pizza-updated.webp" alt="פיצה נאפוליטנית עם רוטב עגבניות ובזיליקום" loading="lazy">
+              <div class="dish-copy">
+                <h3>פיצה</h3>
+                <p>בצק נאפוליטני שתופס נפח בתסיסה ארוכה, נפתח בידיים ונאפה בטאבון.</p>
+              </div>
+            </article>
+            <article class="dish-card dish-pasta">
+              <img src="photos/pasta-updated.webp" alt="פסטה טרייה בעבודת יד" loading="lazy">
+              <div class="dish-copy">
+                <h3>פסטה</h3>
+                <p>לשים, מרדדים וחותכים פסטה טרייה כמו שמכינים במטבח האיטלקי.</p>
+              </div>
+            </article>
+            <article class="dish-card dish-lasagna">
+              <img src="photos/lasagnia-updated.webp" alt="לזניה בשכבות" loading="lazy">
+              <div class="dish-copy">
+                <h3>לזניה</h3>
+                <p>שכבות של פסטה, רוטב עגבניות וגבינה שנאפות יחד בתנור.</p>
+              </div>
+            </article>
+            <article class="dish-card dish-tiramisu">
+              <img src="photos/tirumisu.webp?v=2" alt="טירמיסו עם שכבת קקאו" loading="lazy">
+              <div class="dish-copy">
+                <h3>טירמיסו</h3>
+                <p>קינוח איטלקי בשכבות, עם קרם וקקאו לסיום הארוחה.</p>
+              </div>
+            </article>
           </div>
-        </div>
-
-        <div class="menu-showcase">
-        <div class="menu-grid" data-stagger="90">
-
-          <!-- Dish 1 — Pizza -->
-          <article class="dish-item reveal">
-            <div class="dish-text">
-              <span class="dish-text-label">המנה הראשונה</span>
-              <h3>הפיצה</h3>
-            </div>
-            <div class="dish-visual">
-              <div class="dish-visual-inner" style="background-image: url('photos/pizza.webp');"></div>
-            </div>
-            <div class="dish-description">
-              <p>בצק נאפוליטני שתוסס 48 שעות, נפתח בידיים ונאפה בטאבון לוהט. קריספי מבחוץ, רך ואוורירי מבפנים.</p>
-            </div>
-          </article>
-
-          <!-- Dish 2 — Pasta -->
-          <article class="dish-item reveal">
-            <div class="dish-text">
-              <span class="dish-text-label">המנה השנייה</span>
-              <h3>הפסטה</h3>
-            </div>
-            <div class="dish-visual">
-              <div class="dish-visual-inner" style="background-image: url('photos/pasta.webp');"></div>
-            </div>
-            <div class="dish-description">
-              <p>רידוד וחיתוך פסטה טרייה בעבודת יד — טליאטלה מכוסה אבק קמח על משטח עץ. הפשטות שהופכת לאמנות.</p>
-            </div>
-          </article>
-
-          <!-- Dish 3 — Lasagne -->
-          <article class="dish-item reveal">
-            <div class="dish-text">
-              <span class="dish-text-label">המנה השלישית</span>
-              <h3>הלזניה</h3>
-            </div>
-            <div class="dish-visual">
-              <div class="dish-visual-inner" style="background-image: url('photos/lasagnia.webp');"></div>
-            </div>
-            <div class="dish-description">
-              <p>שכבות מושלמות של רוטב עגבניות עמוק, גבינה מותכת ומבעבעת. כל פרוסה — סיפור בפני עצמו.</p>
-            </div>
-          </article>
-
-          <!-- Dish 4 — Tiramisu -->
-          <article class="dish-item reveal">
-            <div class="dish-text">
-              <span class="dish-text-label">הקינוח</span>
-              <h3>הטירמיסו</h3>
-            </div>
-            <div class="dish-visual">
-              <div class="dish-visual-inner" style="background-image: url('photos/tirumisu.webp');"></div>
-            </div>
-            <div class="dish-description">
-              <p>הקלאסיקה האיטלקית בגרסה האישית: קעריות מעוצבות שכיף להכין ביחד ועוד יותר כיף לאכול.</p>
-            </div>
-          </article>
-
-        </div>
         </div>
       </section>
 
-      <!-- TIMELINE -->
-      <section class="section timeline-section" id="schedule" aria-labelledby="schedule-title">
-        <div class="container">
-          <div class="section-heading reveal">
-            <p class="section-kicker">מהרגע הראשון ועד הביס האחרון</p>
-            <h2 id="schedule-title">איך נראה הלו״ז שלנו?</h2>
+      <section class="section why-section" id="why" aria-labelledby="why-title">
+        <div class="section-inner">
+          <h2 id="why-title">למה איטלקיאנה?</h2>
+          <div class="why-grid">
+            <article>
+              <h3>מכינים בעצמכם</h3>
+              <p>כולם משתתפים בהכנה, מהבצק הראשון ועד הגשת המנות לשולחן.</p>
+            </article>
+            <article>
+              <h3>לומדים מהמטבח האיטלקי</h3>
+              <p>מכירים חומרי גלם וטכניקות שעוזרים להכין פיצה ופסטה גם בבית.</p>
+            </article>
+            <article>
+              <h3>יושבים יחד לאכול</h3>
+              <p>סדנה משפחתית או זוגית בפרדס חנה־כרכור, שמסתיימת בארוחה משותפת.</p>
+            </article>
           </div>
-          <ol class="timeline">
-            <li class="timeline-item reveal">
-              <div class="timeline-item-header">
-                <time datetime="18:00">18:00</time>
-                <span class="timeline-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M8 22h8M6 2h12l-1 8H7L6 2z"/>
-                    <path d="M7 10c0 5 10 5 10 0"/>
-                  </svg>
-                </span>
-              </div>
-              <div class="timeline-item-content">
-                <h3>לפני שהידיים מתלכלכות</h3>
-                <p>מוזיקה איטלקית ברקע, כוס משקה ביד ונשנוש קטן לפתיחת התיאבון.</p>
-              </div>
+        </div>
+      </section>
+
+      <section class="section schedule-section" id="schedule" aria-labelledby="schedule-title">
+        <div class="section-inner">
+          <h2 id="schedule-title">איך נראה הערב?</h2>
+          <ol class="schedule-grid">
+            <li>
+              <time datetime="18:00">18:00</time>
+              <h3>נפגשים במטבח</h3>
+              <p>מתחילים בהיכרות, מוזיקה ונשנוש קטן.</p>
             </li>
-            <li class="timeline-item reveal">
-              <div class="timeline-item-header">
-                <time datetime="18:20">18:20</time>
-                <span class="timeline-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M14.5 10c-.83 0-1.5-.67-1.5-1.5v-5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5v5c0 .83-.67 1.5-1.5 1.5z"/>
-                    <path d="M20.5 10H19V8.5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
-                    <path d="M9.5 14.5c.83 0 1.5.67 1.5 1.5v5c0 .83-.67 1.5-1.5 1.5S8 21.83 8 21v-5c0-.83.67-1.5 1.5-1.5z"/>
-                    <path d="M3.5 14H5v1.5c0 .83-.67 1.5-1.5 1.5S2 16.33 2 15.5 2.67 14 3.5 14z"/>
-                    <path d="M14 14.5c0-.83.67-1.5 1.5-1.5h5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5h-5c-.83 0-1.5-.67-1.5-1.5z"/>
-                    <path d="M15.5 19H14v1.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5z"/>
-                    <path d="M10 9.5C10 8.67 9.33 8 8.5 8h-5C2.67 8 2 8.67 2 9.5S2.67 11 3.5 11h5c.83 0 1.5-.67 1.5-1.5z"/>
-                    <path d="M8.5 5H10V3.5C10 2.67 9.33 2 8.5 2S7 2.67 7 3.5 7.67 5 8.5 5z"/>
-                  </svg>
-                </span>
-              </div>
-              <div class="timeline-item-content">
-                <h3>נכנסים לקצב (וקמח)</h3>
-                <p>לומדים את הסודות של הבצק האיטלקי, לשים ביחד ויוצרים את הבסיס להכל.</p>
-              </div>
+            <li>
+              <time datetime="18:20">18:20</time>
+              <h3>לשים ומרדדים</h3>
+              <p>מכינים את הבצק ולומדים איך לעבוד איתו.</p>
             </li>
-            <li class="timeline-item reveal">
-              <div class="timeline-item-header">
-                <time datetime="19:15">19:15</time>
-                <span class="timeline-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5-2 1.6-3 3.5-3 5.5a7 7 0 0 0 7 7z"/>
-                  </svg>
-                </span>
-              </div>
-              <div class="timeline-item-content">
-                <h3>הטאבון נדלק</h3>
-                <p>מרכיבים את הפיצות והלזניות, חותכים את הפסטה הטרייה ומכינים את הקינוחים.</p>
-              </div>
+            <li>
+              <time datetime="19:15">19:15</time>
+              <h3>מבשלים ואופים</h3>
+              <p>מרכיבים את המנות ומכניסים אותן לטאבון ולתנור.</p>
             </li>
-            <li class="timeline-item reveal">
-              <div class="timeline-item-header">
-                <time datetime="20:00">20:00</time>
-                <span class="timeline-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M3 11l19-9-9 19-2-8-8-2z"/>
-                  </svg>
-                </span>
-              </div>
-              <div class="timeline-item-content">
-                <h3>אוליביאמו! (חוגגים)</h3>
-                <p>מתיישבים סביב שולחן עץ ארוך לארוחה משותפת ומטורפת של כל מה שהכנתם.</p>
-              </div>
+            <li>
+              <time datetime="20:00">20:00</time>
+              <h3>מתיישבים לשולחן</h3>
+              <p>אוכלים יחד את מה שהכנתם במהלך הסדנה.</p>
             </li>
           </ol>
         </div>
       </section>
 
-      <!-- ABOUT -->
       <section class="section about-section" id="about" aria-labelledby="about-title">
-        <div class="container about-grid">
-          <div class="about-copy reveal">
-            <p class="section-kicker">מי אנחנו</p>
-            
-            <h2 id="about-title">קסם איטלקי, בגובה העיניים</h2>
-            <p>
-              האהבה שלנו לאוכל איטלקי התחילה מהתשוקה לפשטות, לחומרי גלם מעולים ולרגעים שבהם כל המשפחה נפגשת במטבח.
-              הקמנו את איטלקיאנה בפרדס חנה כדי להביא את הקסם הזה אליכם – בלי פוזה, בגובה העיניים, ועם המון אהבה ושמחה.
-            </p>
+        <div class="section-inner about-layout">
+          <div class="about-copy">
+            <h2 id="about-title">קצת עלינו</h2>
+            <p>איטלקיאנה נולדה בפרדס חנה מתוך אהבה למטבח האיטלקי ולרגעים שבהם כולם נפגשים סביב שולחן אחד.</p>
+            <p>בסדנה אנחנו עובדים עם חומרי גלם פשוטים, מכינים את המנות יחד ומשאירים מקום גם לארוחה ארוכה בסוף.</p>
+            <a class="button button-outline" href="#registration">להרשמה לסדנה</a>
           </div>
-          <div class="about-visual reveal" role="img" aria-label="ידיים לשות בצק על שולחן עץ מקומח">
-            <div class="about-float-card">
-              <div class="about-float-card-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-                </svg>
-              </div>
-              <div class="about-float-card-text">
-                <strong>200+ משפחות</strong>
-                <span>יצאו עם חיוך ✨</span>
-              </div>
-            </div>
-          </div>
+          <img src="photos/baking.webp" alt="הכנת בצק במטבח" loading="lazy">
         </div>
       </section>
 
-      <!-- FAQ -->
       <section class="section faq-section" id="faq" aria-labelledby="faq-title">
-        <div class="container faq-layout">
-          <div class="section-heading reveal">
-            <p class="section-kicker">לפני שנרשמים</p>
-            <h2 id="faq-title">שאלות נפוצות</h2>
-          </div>
-          <div class="faq-list reveal">
-            <div class="faq-item">
-              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-answer-1">
-                <span>לאילו גילאים הסדנה מתאימה?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-              <div class="faq-panel" id="faq-answer-1">
-                <p>הסדנה מותאמת לחלוטין לכל המשפחה! ילדים (מגיל 5 ומעלה) נהנים מאוד ללוש ולעצב, ומבוגרים מקבלים טיפים מקצועיים לבישול ביתי ברמה גבוהה.</p>
-              </div>
-            </div>
-            <div class="faq-item">
-              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-answer-2">
-                <span>צריך ידע קודם בבישול?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-              <div class="faq-panel" id="faq-answer-2">
-                <p>ממש לא. אנחנו מלמדים הכל מאפס, שלב אחר שלב.</p>
-              </div>
-            </div>
-            <div class="faq-item">
-              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-answer-3">
-                <span>האם האוכל כשר?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-              <div class="faq-panel" id="faq-answer-3">
-                <p>הסדנה חלבית/צמחונית, חומרי הגלם כשרים.</p>
-              </div>
-            </div>
-            <div class="faq-item">
-              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-answer-4">
-                <span>כמה זמן נמשכת הסדנה?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-              <div class="faq-panel" id="faq-answer-4">
-                <p>כ-3 שעות של חוויה, בישול וארוחה.</p>
-              </div>
-            </div>
+        <div class="section-inner faq-layout">
+          <h2 id="faq-title">שאלות נפוצות</h2>
+          <div class="faq-list">
+            <details name="faq">
+              <summary><span>לאילו גילאים הסדנה מתאימה?</span><span class="faq-action" aria-hidden="true"></span></summary>
+              <p>הסדנה מתאימה למשפחות עם ילדים מגיל 5 ומעלה, וגם למבוגרים שרוצים ללמוד לבשל יחד.</p>
+            </details>
+            <details name="faq">
+              <summary><span>צריך ידע קודם בבישול?</span><span class="faq-action" aria-hidden="true"></span></summary>
+              <p>אין צורך בניסיון קודם. עוברים יחד על השלבים ומכינים את המנות במהלך הסדנה.</p>
+            </details>
+            <details name="faq">
+              <summary><span>האם האוכל כשר?</span><span class="faq-action" aria-hidden="true"></span></summary>
+              <p>הסדנה חלבית וצמחונית, וחומרי הגלם כשרים.</p>
+            </details>
+            <details name="faq">
+              <summary><span>כמה זמן נמשכת הסדנה?</span><span class="faq-action" aria-hidden="true"></span></summary>
+              <p>כשלוש שעות של הכנה, בישול וארוחה משותפת.</p>
+            </details>
           </div>
         </div>
       </section>
 
-      <!-- REGISTRATION -->
       <section class="section registration-section" id="registration" aria-labelledby="registration-title">
-        <div class="container">
-          <div class="registration-card reveal">
-            <div class="registration-heading">
-              <p class="section-kicker">מספר המקומות מוגבל</p>
-              <h2 id="registration-title">תופסים מקום בסדנה</h2>
-              <p>השאירו פרטים ונחזור אליכם עם התאריך הקרוב וההתאמה הכי טובה לחוויה שלכם.</p>
-            </div>
-            <form class="registration-form" action="https://formsubmit.co/ALONKATZ09@GMAIL.COM" method="POST" data-registration-form>
-              <input type="hidden" name="_subject" value="פנייה חדשה מסדנת איטלקיאנה" />
-              <input type="hidden" name="_template" value="table" />
-              <input type="hidden" name="_captcha" value="false" />
-              <div class="form-field">
-                <label for="full-name">שם מלא</label>
-                <input id="full-name" name="שם מלא" type="text" autocomplete="name" required />
-              </div>
-              <div class="form-field">
-                <label for="phone">מספר טלפון</label>
-                <input id="phone" name="מספר טלפון" type="tel" autocomplete="tel" inputmode="tel" required />
-              </div>
-              <div class="form-field">
-                <label for="participants">כמות משתתפים</label>
-                <input id="participants" name="כמות משתתפים" type="number" min="1" max="30" inputmode="numeric" required />
-              </div>
-              <div class="form-field">
-                <label for="experience-type">סוג החוויה</label>
-                <select id="experience-type" name="סוג החוויה" required>
-                  <option value="" selected disabled>בחרו סוג חוויה</option>
-                  <option value="משפחתית">משפחתית</option>
-                  <option value="זוגית">זוגית</option>
-                  <option value="אחר">אחר</option>
-                </select>
-              </div>
-              <div class="form-actions">
-                <a class="btn btn-whatsapp" href="https://wa.me/972584846272?text=היי%20אשמח%20לפרטים%20על%20סדנת%20איטלקיאנה" target="_blank" rel="noopener">לשלוח הודעת וואטסאפ</a>
-                <button class="btn btn-submit" type="submit" data-submit-button>שליחת פרטים במייל</button>
-              </div>
-            </form>
+        <div class="section-inner registration-layout">
+          <div class="registration-copy">
+            <h2 id="registration-title">נרשמים לסדנה</h2>
+            <p>השאירו פרטים ונחזור אליכם עם מועדים ופרטים נוספים.</p>
+            <a class="button button-light" href="https://wa.me/972584846272?text=היי%20אשמח%20לפרטים%20על%20סדנת%20איטלקיאנה" target="_blank" rel="noopener">הודעה בוואטסאפ</a>
           </div>
+          <form class="registration-form" action="https://formsubmit.co/ALONKATZ09@GMAIL.COM" method="POST">
+            <input type="hidden" name="_subject" value="פנייה חדשה מסדנת איטלקיאנה">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+            <div class="form-field">
+              <label for="full-name">שם מלא</label>
+              <input id="full-name" name="שם מלא" type="text" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="phone">מספר טלפון</label>
+              <input id="phone" name="מספר טלפון" type="tel" autocomplete="tel" required>
+            </div>
+            <div class="form-field">
+              <label for="participants">כמות משתתפים</label>
+              <input id="participants" name="כמות משתתפים" type="number" min="1" max="30" inputmode="numeric" required>
+            </div>
+            <div class="form-field">
+              <label for="experience-type">סוג הסדנה</label>
+              <select id="experience-type" name="סוג החוויה" required>
+                <option value="" selected disabled>בחרו סוג סדנה</option>
+                <option value="משפחתית">משפחתית</option>
+                <option value="זוגית">זוגית</option>
+                <option value="אחר">אחר</option>
+              </select>
+            </div>
+            <button class="button button-primary" type="submit">שליחת הפרטים</button>
+          </form>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div class="container footer-inner">
-        <p>איטלקיאנה · סדנת בישול איטלקית בפרדס חנה־כרכור</p>
-        <a href="#hero">חזרה למעלה</a>
+      <div class="footer-inner">
+        <span class="footer-brand">איטלקיאנה</span>
+        <span>סדנת בישול איטלקית בפרדס חנה־כרכור</span>
+        <a href="#top">חזרה למעלה</a>
       </div>
     </footer>
-
-    <script src="script.js" defer></script>
+    <script src="script.js?v=3" defer></script>
   </body>
 </html>
