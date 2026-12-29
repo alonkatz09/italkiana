@@ -1022,3 +1022,40 @@ body, .menu-section, .why-section, .schedule-section, .about-section,
 .registration-section .site-footer { border-top-color: rgba(248, 245, 237, .18); }
 .registration-section .footer-inner { color: rgba(248, 245, 237, .7); }
 .registration-section .footer-brand { color: #f8f5ed; }
+
+/* Three-color system: paper background, dark green secondary, red accent touches. */
+:root {
+  --paper: #f8f5ed;
+  --ink: #29362d;
+  --olive: #29362d;
+  --muted: #4d594e;
+  --sage: #dfe6da;
+  --terracotta: #ac1e20;
+  --rose: #f1e3df;
+  --line: rgba(41, 54, 45, .19);
+}
+body { background: var(--paper); color: var(--ink); }
+.site-header { background: #29362d; }
+.menu-section { background: #dfe6da; }
+.about-section { background: #f1e3df; }
+.schedule-section { background: #f7f5ef; }
+.why-grid article, .why-grid article:first-child, .why-grid article + article { background: #dfe6da; }
+
+/* Red only in small touches. */
+.menu-section h2::after, .why-section h2::after, .schedule-section h2::after { background: #ac1e20; }
+.faq-action { color: #ac1e20; }
+.schedule-grid time { background: #f1e3df; color: #ac1e20; }
+.button:hover, .header-button:hover { background: #ac1e20; }
+a:focus-visible, button:focus-visible, summary:focus-visible,
+input:focus-visible, select:focus-visible { outline-color: #ac1e20; }
+@media (min-width: 801px) {
+  .schedule-grid .schedule-progress { background: #ac1e20; }
+  .schedule-grid li.step-active::after { background: #ac1e20; box-shadow: 0 0 0 2px rgba(172, 30, 32, .35); }
+  .schedule-grid li.step-active { border-color: rgba(172, 30, 32, .45); }
+}
+
+/* Lead card in the red accent. */
+.registration-section { background: #ac1e20; }
+.registration-form button { background: #29362d; }
+.registration-form button:hover { background: #1e2a22; }
+.registration-copy .button:hover { background: #29362d; color: #f8f5ed; }
