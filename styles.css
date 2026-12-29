@@ -1120,3 +1120,15 @@ body, .menu-section, .schedule-section, .about-section, .why-section, .faq-secti
   font-size: 1.05rem;
   line-height: 1.7;
 }
+
+/* Bigger dish titles, much more breathing room between dishes. */
+.dish-grid { gap: clamp(72px, 8vw, 120px) clamp(36px, 5vw, 72px); }
+.dish-card h3 {
+  font-size: clamp(2.4rem, 4vw, 3.6rem);
+  margin-bottom: 22px;
+}
+.dish-copy { padding-top: 24px; }
+@media (max-width: 560px) {
+  .dish-grid { gap: 64px 0; }
+  .dish-card h3 { font-size: 2.4rem; }
+}
