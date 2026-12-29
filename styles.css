@@ -1132,3 +1132,90 @@ body, .menu-section, .schedule-section, .about-section, .why-section, .faq-secti
   .dish-grid { gap: 64px 0; }
   .dish-card h3 { font-size: 2.4rem; }
 }
+
+/* Mobile fixes: hero placement, centered logo, aligned timeline, tighter lead card. */
+@media (max-width: 800px) {
+  .header-inner {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+  }
+  .mobile-nav { grid-column: 1; justify-self: start; }
+  .wordmark { grid-column: 2; justify-self: center; text-align: center; }
+  .header-button { grid-column: 3; justify-self: end; }
+  .desktop-nav { display: none; }
+
+  .hero {
+    min-height: 0;
+    padding: 56px 20px 190px;
+    background-position: center bottom;
+    background-size: 150% auto;
+    text-align: center;
+  }
+  .hero h1 { font-size: clamp(2.6rem, 11vw, 3.4rem); }
+  .hero-actions { justify-content: center; flex-wrap: wrap; }
+
+  .schedule-grid { padding: 0; margin: 0; }
+  .schedule-grid::before { right: 9px; top: 30px; bottom: 30px; }
+  .schedule-grid li, .schedule-grid li:first-child, .schedule-grid li + li,
+  .schedule-grid li:nth-child(even), .schedule-grid li:nth-child(odd) {
+    width: calc(100% - 40px);
+    margin: 0 40px 16px 0;
+    padding: 18px 20px;
+    align-self: auto;
+    text-align: right;
+    box-sizing: border-box;
+  }
+  .schedule-grid li:last-child { margin-bottom: 0; }
+  .schedule-grid li::after, .schedule-grid li:nth-child(even)::after,
+  .schedule-grid li:nth-child(odd)::after {
+    right: -38px;
+    left: auto;
+    top: 26px;
+  }
+
+  .registration-section {
+    margin: 10px;
+    padding-block: 40px 26px;
+    border-radius: 24px;
+  }
+  .registration-copy h2 { font-size: clamp(2.3rem, 10vw, 3rem); }
+  .registration-copy p { margin-top: 14px; font-size: 1.05rem; }
+  .registration-copy .button { margin-top: 20px; }
+  .registration-form { margin-top: 30px; gap: 12px; }
+  .registration-form input, .registration-form select { min-height: 52px; }
+  .registration-form button { min-height: 54px; }
+  .registration-section .site-footer { margin-top: 30px; padding-top: 18px; }
+  .section { padding-block: 44px; }
+}
+@media (max-width: 800px) {
+  .header-inner { grid-template-rows: auto; min-height: 56px; }
+  .mobile-nav, .wordmark, .header-button { grid-row: 1; }
+  .hero { padding-bottom: 150px; background-size: 170% auto; }
+}
+@media (max-width: 800px) {
+  .hero {
+    padding: 44px 20px 230px;
+    background-size: cover;
+    background-position: center 78%;
+  }
+}
+@media (max-width: 800px) {
+  .hero {
+    display: block;
+    margin-top: 0;
+    min-height: 0;
+    padding: 40px 20px 200px;
+    background-size: 220% auto;
+    background-position: center bottom;
+  }
+}
+@media (max-width: 800px) {
+  .hero { margin-top: 84px; }
+}
+@media (max-width: 800px) {
+  .hero { padding-bottom: 170px; background-size: 135% auto; background-position: center bottom; }
+}
+@media (max-width: 800px) {
+  .hero { padding-bottom: 96px; background-size: 118% auto; }
+}
