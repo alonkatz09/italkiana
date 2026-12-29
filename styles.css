@@ -1059,3 +1059,36 @@ input:focus-visible, select:focus-visible { outline-color: #ac1e20; }
 .registration-form button { background: #29362d; }
 .registration-form button:hover { background: #1e2a22; }
 .registration-copy .button:hover { background: #29362d; color: #f8f5ed; }
+
+/* One background color everywhere, like before. */
+body, .menu-section, .schedule-section, .about-section, .why-section, .faq-section { background: #f8f5ed; }
+.why-grid article, .why-grid article:first-child, .why-grid article + article { background: #fffdf8; }
+.dish-card { background: #fffdf8; }
+.schedule-grid li { background: #fffdf8; }
+
+/* Faint little white pizza logos inside the red lead card. */
+.registration-section {
+  background-color: #ac1e20;
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><g fill='none' stroke='%23ffffff' stroke-width='2'><path d='M60 92 L28 38 Q60 22 92 38 Z'/><path d='M28 38 Q60 22 92 38' stroke-width='5'/><circle cx='52' cy='48' r='5'/><circle cx='70' cy='58' r='5'/><circle cx='58' cy='72' r='4'/></g></svg>");
+  background-size: 120px 120px;
+  background-repeat: repeat;
+}
+.registration-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(172, 30, 32, .88);
+  border-radius: inherit;
+  pointer-events: none;
+}
+.registration-section { position: relative; overflow: hidden; }
+.registration-section .section-inner, .registration-section .site-footer { position: relative; z-index: 1; }
+
+/* The three footer items after the form, centered. */
+.registration-section .footer-inner {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+}
