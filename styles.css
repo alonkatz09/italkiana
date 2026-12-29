@@ -912,3 +912,51 @@ body, .menu-section, .why-section, .schedule-section, .about-section,
   .dish-grid { grid-template-columns: 1fr; }
   .dish-card img { aspect-ratio: 1.7; }
 }
+
+/* Big colored lead card, like the other projects: everything inside, nothing below. */
+.registration-section {
+  background: #e1e7db;
+  margin: 16px;
+  border-radius: 30px;
+  padding-block: clamp(48px, 6vw, 88px) clamp(28px, 4vw, 48px);
+}
+.registration-layout { align-items: start; }
+.registration-copy h2 { color: var(--olive); }
+.registration-form {
+  background: #fffdf8;
+  border-radius: 26px;
+  padding: clamp(24px, 3.5vw, 44px);
+  box-shadow: 0 18px 50px rgba(53, 70, 56, .14);
+}
+.registration-section .site-footer {
+  margin-top: clamp(36px, 5vw, 64px);
+  padding: 22px 0 0;
+  border-top: 1px solid rgba(53, 70, 56, .18);
+}
+.registration-section .footer-inner { width: 100%; }
+@media (max-width: 800px) {
+  .registration-section { margin: 10px; border-radius: 22px; }
+}
+
+/* Evening timeline progress rail: scroll-following on desktop only. */
+@media (min-width: 801px) {
+  .schedule-grid { --rail-filled: 0px; }
+  .schedule-grid::before { background: #d4dfcf; }
+  .schedule-grid .schedule-progress {
+    position: absolute;
+    right: calc(50% - 1px);
+    top: 28px;
+    width: 3px;
+    height: var(--rail-filled);
+    border-radius: 8px;
+    background: linear-gradient(#354638, #7d9b76);
+    pointer-events: none;
+  }
+  .schedule-grid li::after { background: #c3cebd; box-shadow: 0 0 0 2px #d4dfcf; transition: background .3s ease, box-shadow .3s ease; }
+  .schedule-grid li.step-active::after { background: var(--olive); box-shadow: 0 0 0 2px #a4b89d; }
+  .schedule-grid li { opacity: .55; transition: opacity .35s ease, border-color .35s ease; }
+  .schedule-grid li.step-active { opacity: 1; border-color: #a4b89d; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .schedule-grid li, .schedule-grid li::after { transition: none; }
+}
