@@ -1249,3 +1249,15 @@ body, .menu-section, .schedule-section, .about-section, .why-section, .faq-secti
     padding-bottom: 40px;
   }
 }
+
+/* Intermediate screens: mid hero image. Mobile: background starts at the very top, behind the header. */
+@media (min-width: 801px) and (max-width: 1250px) {
+  .hero {
+    background-image: url("photos/hero-mid.webp");
+    background-size: cover;
+    background-position: center bottom;
+  }
+}
+@media (max-width: 800px) {
+  .hero { margin-top: 0; padding-top: 120px; }
+}
