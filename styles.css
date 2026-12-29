@@ -1092,3 +1092,31 @@ body, .menu-section, .schedule-section, .about-section, .why-section, .faq-secti
   text-align: center;
   gap: 8px;
 }
+
+/* Dishes: no white cards, title above image, description below, all centered. */
+.dish-card {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  overflow: visible;
+  text-align: center;
+}
+.dish-card h3 {
+  margin-bottom: 16px;
+  color: var(--olive);
+  font-size: clamp(1.7rem, 2.6vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: -.04em;
+}
+.dish-card img {
+  border-radius: 22px;
+  box-shadow: 0 14px 34px rgba(41, 54, 45, .14);
+}
+.dish-copy { padding: 18px 10px 0; }
+.dish-copy p {
+  margin: 0 auto;
+  max-width: 38ch;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
