@@ -960,3 +960,65 @@ body, .menu-section, .why-section, .schedule-section, .about-section,
 @media (prefers-reduced-motion: reduce) {
   .schedule-grid li, .schedule-grid li::after { transition: none; }
 }
+
+/* Lead card like Roni Fitness: dark card, everything centered, no white shell. */
+.registration-section {
+  background: #29362d;
+  color: #f8f5ed;
+  padding-block: clamp(56px, 7vw, 100px) clamp(28px, 4vw, 44px);
+}
+.registration-layout {
+  display: block;
+  max-width: 720px;
+  margin-inline: auto;
+  text-align: center;
+}
+.registration-copy h2 {
+  color: #fff;
+  font-size: clamp(2.8rem, 6vw, 5.2rem);
+  line-height: 1.1;
+}
+.registration-copy p {
+  margin: 20px auto 0;
+  max-width: 46ch;
+  color: rgba(248, 245, 237, .78);
+  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+}
+.registration-copy .button {
+  margin-top: 28px;
+  background: #f8f5ed;
+  color: #29362d;
+}
+.registration-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: clamp(36px, 5vw, 56px);
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  text-align: right;
+}
+.registration-form .form-field label { color: rgba(248, 245, 237, .85); }
+.registration-form input, .registration-form select {
+  min-height: 58px;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 12px;
+  background: #fff;
+  font-size: 1.05rem;
+}
+.registration-form button {
+  justify-self: stretch;
+  min-height: 60px;
+  margin-top: 6px;
+  border-radius: 12px;
+  background: var(--terracotta);
+  color: #fff;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+.registration-section .site-footer { border-top-color: rgba(248, 245, 237, .18); }
+.registration-section .footer-inner { color: rgba(248, 245, 237, .7); }
+.registration-section .footer-brand { color: #f8f5ed; }
