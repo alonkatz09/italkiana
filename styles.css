@@ -1228,3 +1228,7 @@ body, .menu-section, .schedule-section, .about-section, .why-section, .faq-secti
     object-fit: cover;
   }
 }
+@media (max-width: 800px) {
+  .dish-card img, .about-layout img { aspect-ratio: 8 / 10; }
+  .dish-card picture, .about-layout picture { display: block; }
+}
