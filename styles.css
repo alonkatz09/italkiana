@@ -1237,3 +1237,15 @@ body, .menu-section, .schedule-section, .about-section, .why-section, .faq-secti
   .hero .button, .hero-actions .button { padding: 9px 16px; font-size: .92rem; border-radius: 10px; }
 }
 @media (max-width: 800px) { .dish-card img, .about-layout img { aspect-ratio: 9 / 16; } }
+
+/* Correction: only the hero image is vertical on mobile; other images back to normal. */
+@media (max-width: 800px) {
+  .dish-card img, .about-layout img { aspect-ratio: auto; }
+  .hero {
+    min-height: 150vw;
+    background-image: url("photos/hero-mobile.webp");
+    background-size: cover;
+    background-position: center top;
+    padding-bottom: 40px;
+  }
+}
